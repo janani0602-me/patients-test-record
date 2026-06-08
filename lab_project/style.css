@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background-size:cover;
+    background-position:center;
+}
+
+/* MAIN CONTAINER – CENTER ALL */
+.main-container{
+    width:400px;
+    margin:100px auto;
+    padding:20px;
+    text-align:center;
+    background:rgba(255,255,255,0.95);
+    border-radius:10px;
+}
+
+/* INPUTS */
+input, select{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+}
+
+/* BUTTON */
+button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin:5px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+table, th, td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+/* PAGE SPECIFIC BACKGROUNDS */
+body.login-page{background-image:url('images/login_bg.jpg');}
+body.dashboard-page{background-image:url('images/dashboard_bg.jpg');}
+body.patients-page{background-image:url('images/patients_bg.jpg');}
+body.tests-page{background-image:url('images/tests_bg.jpg');}
+body.reports-page{background-image:url('images/reports_bg.jpg');}
